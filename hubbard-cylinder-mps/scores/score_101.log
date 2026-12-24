@@ -1,0 +1,26 @@
+[warm-up fix applied to MCState.sample]
+[score] Hubbard/rectangular-4x16_64_PO_26_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 101
+[score] burn-in 256/256 sweeps per chain, 3.8 min
+[hub.cpp against the submitted kernel, 16 samples: largest difference 2.27e-13]
+[score] local-energy check (block 0): max |dE| 3.34e-13, pass True
+[score] 8192 samples, 10.6 min, E_total -54.620164, sigma_total 0.00736
+[score] 16384 samples, 13.2 min, E_total -54.614424, sigma_total 0.00536
+[score] 24576 samples, 15.8 min, E_total -54.614801, sigma_total 0.00506
+[log psi of the sampler against the submitted state: largest difference 9.2e-13]
+[score] 32768 samples, 18.3 min, E_total -54.613538, sigma_total 0.00365
+[score] 40960 samples, 20.9 min, E_total -54.615442, sigma_total 0.00359
+[score] 49152 samples, 23.8 min, E_total -54.613957, sigma_total 0.00362
+[score] 57344 samples, 27.6 min, E_total -54.613536, sigma_total 0.00357
+[log psi of the sampler against the submitted state: largest difference 9.2e-13]
+[score] 65536 samples, 31.4 min, E_total -54.614630, sigma_total 0.00254
+[score] 73728 samples, 35.4 min, E_total -54.615725, sigma_total 0.00253
+[score] 81920 samples, 39.3 min, E_total -54.615700, sigma_total 0.00252
+[score] 90112 samples, 43.0 min, E_total -54.616021, sigma_total 0.00245
+[log psi of the sampler against the submitted state: largest difference 9.2e-13]
+[score] 98304 samples, 46.0 min, E_total -54.616725, sigma_total 0.00249
+[score] 106496 samples, 49.5 min, E_total -54.617025, sigma_total 0.00246
+[score] 114688 samples, 53.6 min, E_total -54.616830, sigma_total 0.00247
+[score] 122880 samples, 57.2 min, E_total -54.616483, sigma_total 0.00246
+[log psi of the sampler against the submitted state: largest difference 9.2e-13]
+[score] 131072 samples, 60.7 min, E_total -54.616879, sigma_total 0.00177
+[score] E/site -0.85338873 +- 2.8e-05, status warn, qualified True, 131072 samples, 1.01 h
