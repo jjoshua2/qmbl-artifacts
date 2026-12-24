@@ -23,9 +23,10 @@ python op_verify.py score --instance-file instances/Hchain/chain_22_O_R1_sto6g.j
 ## The local-energy kernel
 
 It contracts `<x|H|psi>` with H as a matrix product operator (block2's SVD construction, cutoff 1e-17). That is the
-complete sum over connected configurations, up to about 21,000 of them, without listing them. On samples of the four
-states it agrees with the full sum to 5e-8 hartree or better. A full run takes about 45 minutes on one CPU core with the
-unmodified verifier v1.14.3; nearly all of that is the verifier's own cross-check of the kernel.
+complete sum over connected configurations, up to about 21,000 of them, without listing them. In the verifier's own
+cross-checks it agrees with the full sum to 1.7e-7 hartree or better, where about 1e-6 is allowed. A full run took 41 to
+43 minutes on one CPU core with the verifier's code as it is, apart from the burn-in fix. Most of that is the
+cross-check. The other runs shared the machine and took up to 73 minutes.
 
 ## Checks
 
