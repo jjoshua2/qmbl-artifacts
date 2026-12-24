@@ -1,0 +1,48 @@
+{
+ "instance_id": "Hchain/chain_22_O_R2.8_sto6g",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 1,
+   "energy_per_site": -0.5053250717776778,
+   "sigma_per_site": 1.9288997319177335e-09,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 4922.972531445999,
+   "state_hash": "bef51b87c3a461ff",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 2,
+   "energy_per_site": -0.5053250734698792,
+   "sigma_per_site": 1.9462139168161944e-09,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 3191.476253912,
+   "state_hash": "bef51b87c3a461ff",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.6175587273506807,
+ "energy_per_site": -0.5053250726162178,
+ "sigma_per_site": 1.3700185432844529e-09,
+ "energy_total": -11.117151597556793,
+ "sigma_total": 3.014040795225796e-08,
+ "target": null,
+ "gap": null,
+ "new_record": null,
+ "first_state_candidate": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
