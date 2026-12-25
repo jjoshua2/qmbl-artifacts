@@ -14,6 +14,13 @@ for x in range(L):
 b = d.expr_builder()
 b.add_sum_term('(C+D)0', h*np.sqrt(2)); b.add_term('((C+(C+D)0)1+D)0', np.array([[i]*4 for i in range(n)]).ravel(), [U]*n)
 mpo = d.get_mpo(b.finalize(adjust_order=True), iprint=0)
+pin, soft = float(os.environ.get('PIN', '0')), mpo               # PIN: energy added to the bands kx = 0 and pi in the first rounds, W = 4
+if pin:
+    q = h.copy()
+    for x in range(L):
+        for y in range(4): q[x*4+y, x*4+y] += pin/2; q[x*4+y, x*4+(y+2) % 4] += pin/2
+    b = d.expr_builder(); b.add_sum_term('(C+D)0', q*np.sqrt(2)); b.add_term('((C+(C+D)0)1+D)0', np.array([[i]*4 for i in range(n)]).ravel(), [U]*n)
+    soft = d.get_mpo(b.finalize(adjust_order=True), iprint=0)
 done = out+'/done.txt'; prev = [int(v) for v in open(done).read().split()] if os.path.exists(done) else []
 cur = out+'/cur.txt'; mid = open(cur).read().split() if os.path.exists(cur) else None       # state after the last finished round
 if mid and int(mid[0]) not in prev: ket = d.copy_mps(d.load_mps(tag='R'+mid[2]), tag='KET')
@@ -24,7 +31,7 @@ for D in [v for v in Ds if v not in prev]:
     k0 = int(mid[1])+1 if mid and int(mid[0]) == D else 0
     for k in range(k0, 12 if first else int(os.environ.get('ROUNDS', '6'))):          # rounds of 2 sweeps
         nz = ([1e-3, 1e-3] if k < 3 else [1e-4]*2 if k < 7 else [1e-5]*2 if k < 10 else [0]*2) if first else ([1e-5]*2 if k == 0 else [1e-6]*2 if k == 1 else [0]*2)
-        e = d.dmrg(mpo, ket, n_sweeps=2, bond_dims=[D]*2, noises=nz, thrds=[1e-7 if nz[0] else 1e-8]*2, iprint=0, tol=0)
+        e = d.dmrg(soft if first and k < 5 else mpo, ket, n_sweeps=2, bond_dims=[D]*2, noises=nz, thrds=[1e-7 if nz[0] else 1e-8]*2, iprint=0, tol=0)
         dw = d.get_dmrg_results()[1][-1]
         print(f'D={D} round {k} E={e:.6f} E/N={e/n:.7f} dw={dw:.2e} {time.time()-t:.0f}s', flush=True)
         ab = 'ab'[k % 2]; d.copy_mps(ket, tag='R'+ab); open(cur+'.new', 'w').write(f'{D} {k} {ab}'); os.replace(cur+'.new', cur)
