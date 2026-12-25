@@ -1,0 +1,52 @@
+{
+ "instance_id": "Hubbard/rectangular-4x16_64_PO_30_2",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 301,
+   "energy_per_site": -1.2201794350575161,
+   "sigma_per_site": 1.6890034000958905e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 6446.185597457003,
+   "state_hash": "971636399560300b",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 302,
+   "energy_per_site": -1.2201987241917989,
+   "sigma_per_site": 1.9541262082175747e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 4711.586280142001,
+   "state_hash": "971636399560300b",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 0.7468031532670789,
+ "energy_per_site": -1.220187683284375,
+ "sigma_per_site": 1.2778401799382916e-05,
+ "energy_total": -78.0920117302,
+ "sigma_total": 0.0008178177151605066,
+ "target": {
+  "energy_per_site": -1.21990625,
+  "sigma_per_site": null,
+  "method": "DMRG",
+  "reference": "[code](https://github.com/varbench/methods/blob/main/programs/dmrg_itensors_hubbard/rectangular-4x16_64_PO_30_2.jl)"
+ },
+ "gap": -0.00023070074800831715,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}

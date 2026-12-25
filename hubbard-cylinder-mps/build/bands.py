@@ -1,4 +1,4 @@
-"""Electrons per band around the ring (kx = 0, pi/2 cosine, pi/2 sine, pi), per spin. bands.py L W NF OUTDIR TAG...; plus free fermions"""
+"""Never run on a folder where a solve is running: they share scratch files. Electrons per band around the ring (kx = 0, pi/2 cosine, pi/2 sine, pi), per spin. bands.py L W NF OUTDIR TAG...; plus free fermions"""
 import sys, numpy as np
 from pyblock2.driver.core import DMRGDriver, SymmetryTypes
 L, W, Nf, out = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]; n = L*W
