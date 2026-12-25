@@ -19,8 +19,8 @@ jobs:
         run: |
           set -eux
           mkdir p && cd p
-          for i in $(seq -w 0 $((PARTS-1))); do gh release download v2026.12-j1j2-su2-dmrg -R jjoshua2/qmbl-artifacts -p "$ASSET.part$i"; done
+          for i in $(seq -f "%02g" 0 $((PARTS-1))); do gh release download v2026.12-j1j2-su2-dmrg -R jjoshua2/qmbl-artifacts -p "$ASSET.part$i"; done
           cat "$ASSET".part* > "$ASSET"
           echo "$SHA  $ASSET" | sha256sum -c -
           gh release upload v2026.12-j1j2-su2-dmrg "$ASSET" -R jjoshua2/qmbl-artifacts --clobber
-          for i in $(seq -w 0 $((PARTS-1))); do gh release delete-asset v2026.12-j1j2-su2-dmrg "$ASSET.part$i" -R jjoshua2/qmbl-artifacts -y; done
+          for i in $(seq -f "%02g" 0 $((PARTS-1))); do gh release delete-asset v2026.12-j1j2-su2-dmrg "$ASSET.part$i" -R jjoshua2/qmbl-artifacts -y; done
