@@ -1,0 +1,31 @@
+name: Publish the frozen SOC 19 MPS
+on:
+  push:
+    branches: [soc19-chi960-20261229]
+    paths: [.github/workflows/publish-soc19.yml]
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'jjoshua2/qmbl-artifacts'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Concatenate and verify the fixed public parts
+        shell: bash
+        run: |
+          set -euo pipefail
+          base='https://raw.githubusercontent.com/jjoshua2/qmbl-artifacts/d53e0f542ff56132873a6e53f82f0e773cb0c21c/checkpoints/soc19-chi960'
+          for i in {00..21}; do
+            curl --fail --silent --show-error --retry 3 -o "part-$i" "$base/part-$i"
+          done
+          cat part-?? > TB-DMFT-SOC_19-chi960.h5
+          echo '1fa6cd79f870eda19f66af4c3535f619f52b7b397dfb20dd7f7c2602ab8481f5  TB-DMFT-SOC_19-chi960.h5' | sha256sum --check
+      - name: Attach the one verified file to a new checkpoint release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v2026.12-soc19-chi960 TB-DMFT-SOC_19-chi960.h5 \
+            --repo jjoshua2/qmbl-artifacts --target d53e0f542ff56132873a6e53f82f0e773cb0c21c --latest=false \
+            --title 'SOC 19 grouped DMRG state, chi 960' \
+            --notes 'Impurity/TB-DMFT-SOC_19. Unmodified complex128 MPS. Apache-2.0. SHA-256 1fa6cd79f870eda19f66af4c3535f619f52b7b397dfb20dd7f7c2602ab8481f5.'
