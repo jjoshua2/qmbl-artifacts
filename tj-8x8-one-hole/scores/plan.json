@@ -1,0 +1,60 @@
+{
+  "seeds": [
+    801,
+    802
+  ],
+  "instance_id": "tJ/square_64_O_h1_J0.333333",
+  "inputs": [
+    "--state",
+    "tj_any.py:build_model",
+    "--params",
+    "tj88h1_G.msgpack",
+    "--kernel",
+    "tj_any.py:make_kernel"
+  ],
+  "provenance": {
+    "instance_sha256": "85fcbe5005fa4cebce0ab1d6d5fcb210ad62aeafa4e0f4e3054dafd2328be347",
+    "verifier_sha256": "f2ff44ca36e099b01d52ff81a7d985ed9d8d8e7949388caf010b2186f954a86c",
+    "verifier_commit": "248067cfa4da20afa2d92c50c1670c1254aa2b9b",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "plain": false,
+    "framework": "flax",
+    "entry_point": "build_model",
+    "state_file_sha256": "95c8187e408b01fa99d2abe71974db6e30f3abc3105c320fd454d1a4b41daf66",
+    "checkpoint_sha256": "77295128a9b92bc317375fe6d4aa13ef4c306a715d1b78f45e210dabb987e8b0",
+    "kernel_sha256": "95c8187e408b01fa99d2abe71974db6e30f3abc3105c320fd454d1a4b41daf66",
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null,
+    "accelerated": {
+      "adapter": "9c8d62e01dfb6a643af177df16de5ce5707e69d1e74b409b75330adc356e0dff",
+      "cpp": "b7696e12fb093b01fb35a87d7104d852ac0a77a64d697f6eab9cbf142f563a5a",
+      "library": "9794f7f46c91ebc01cb3e7167bc0a9de82a31fb3942558f1f80d512b44e120ed",
+      "binding": "00e7966a3b54598c3f63bd4dfd490641a8ef1601b0ebdc32590f10c90b363f8e",
+      "state": "0521669091942663af8e79ad2435151b23efafa4261f0aff16d48c2a2bbe721a"
+    }
+  },
+  "instance_file": "data/tJ/square_64_O_h1_J0.333333.json",
+  "reference_file": "c64.npz",
+  "reference_sha256": "e0d9ab58052028f33f18bd597ccf51a4cf80b293e055c2d47b642961387ad844",
+  "mode": "research",
+  "max_hours": 8.0,
+  "continues": true,
+  "runtime": {
+    "machine": "x86_64",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "cores": 4,
+    "env": {
+      "OMP_NUM_THREADS": "4"
+    }
+  }
+}
