@@ -1,0 +1,52 @@
+{
+ "instance_id": "tJ/rectangular-6x16_96_PO_h8_J0.35",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 601,
+   "energy_per_site": -0.5474864890545502,
+   "sigma_per_site": 1.4624937241023514e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 4983.237513176,
+   "state_hash": "9e1dd5ba171278e2",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 602,
+   "energy_per_site": -0.5474660494071456,
+   "sigma_per_site": 1.3373688035625002e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 7589.858676055999,
+   "state_hash": "9e1dd5ba171278e2",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 1.031379375909635,
+ "energy_per_site": -0.5474753576104946,
+ "sigma_per_site": 9.869388443445768e-06,
+ "energy_total": -52.557634330607485,
+ "sigma_total": 0.0009474612905707937,
+ "target": {
+  "energy_per_site": -0.5470833333333334,
+  "sigma_per_site": null,
+  "method": "DMRG",
+  "reference": "McCulloch, Bishop & Gulacsi, Density matrix renormalization group algorithm and the two-dimensional t-J model, Philos. Mag. B 81, 1603 (2001), doi:10.1080/13642810110051782, arXiv:cond-mat/0103096"
+ },
+ "gap": -0.0007165714129375095,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}

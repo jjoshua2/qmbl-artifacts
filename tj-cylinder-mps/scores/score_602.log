@@ -1,0 +1,15 @@
+[warm-up fix applied to MCState.sample]
+[score] tJ/rectangular-6x16_96_PO_h8_J0.35: second sampler: bond 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 8.0 h; seed 602
+[score] burn-in 256/256 sweeps per chain, 14.4 min
+[score] local-energy check (block 0): max |dE| 4.33e-13, pass True
+[score] 16384 samples, 30.0 min, E_total -52.555647, sigma_total 0.00355
+[score] 32768 samples, 45.3 min, E_total -52.557456, sigma_total 0.00247
+[score] 49152 samples, 59.5 min, E_total -52.556184, sigma_total 0.00245
+[log psi of the sampler against the submitted state: largest difference 3.3e-13]
+[score] 65536 samples, 73.0 min, E_total -52.555152, sigma_total 0.00187
+[score] 81920 samples, 86.5 min, E_total -52.555634, sigma_total 0.00181
+[score] 98304 samples, 99.7 min, E_total -52.555991, sigma_total 0.00182
+[score] 114688 samples, 113.1 min, E_total -52.557061, sigma_total 0.0018
+[log psi of the sampler against the submitted state: largest difference 1.8e-12]
+[score] 131072 samples, 126.5 min, E_total -52.556741, sigma_total 0.00128
+[score] E/site -0.54746605 +- 1.3e-05, status warn, qualified True, 131072 samples, 2.11 h

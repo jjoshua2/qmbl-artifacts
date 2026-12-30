@@ -1,0 +1,401 @@
+{
+ "instance_id": "tJ/rectangular-6x16_96_PO_h8_J0.35",
+ "state": "tj616_D1800.msgpack",
+ "sampler": "second sampler: bond 0.50 + site exchange 0.50, 128 chains",
+ "energy_total": -52.55674074308598,
+ "sigma_total": 0.0012838740514200002,
+ "energy_per_site": -0.5474660494071456,
+ "sigma_per_site": 1.3373688035625002e-05,
+ "variance_total": 0.20535027237417572,
+ "v_score": null,
+ "einf": null,
+ "dof": 88,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0067"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 118734, tail 112350, IAT 1.05"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.01"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +0.69, halves z +1.14, MSER cut 8.8% (z +0.38)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.92 (sqrt-n 2.92, 0.1% 3.17)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9990, chain min 0.9980, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0005295260553577,
+  "e_rhat_bulk": 1.0002827018943616,
+  "e_rhat_folded": 1.0005295260553577,
+  "logabs_rhat": 1.0066762594835539,
+  "logabs_rhat_bulk": 1.0066762594835539,
+  "logabs_rhat_folded": 1.0024608885747193,
+  "ess_bulk": 118734.09932587888,
+  "ess_tail": 112350.1286597016,
+  "ess_raw": 124580.60641223093,
+  "iat": 1.0521059719864372,
+  "tau_netket": 0.02605298599321859,
+  "sigma": 0.0012838740514200002,
+  "sigma_iat": 0.0012838740514200002,
+  "sigma_blocking": 0.0012767988328732994,
+  "sigma_chain_means": 0.001269516575052485,
+  "sigma_ratio_max_min": 1.0113094044218536,
+  "blocking_out_of_levels": false,
+  "geweke_z": 0.6901954696055845,
+  "halves_z": 1.1427913763120618,
+  "mser_cut_fraction": 0.08823529411764706,
+  "mser_cut_steps": 90,
+  "mser_cut_z": 0.38473597915089597,
+  "alpha": 2.917561430895292,
+  "alpha_sqrt_n": 2.917561430895292,
+  "alpha_0p1pct": 3.174191368509572,
+  "trim_1e-4_shift_iid_sigma": -0.1902189323339157,
+  "acceptance_mean": 0.9990158081054688,
+  "acceptance_chain_min": 0.998046875,
+  "acceptance_last_over_first": 1.0039523269708017,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.5101175640475333
+ },
+ "n_chains": 128,
+ "n_steps": 1024,
+ "n_samples": 131072,
+ "imag_max": 0.0,
+ "wall_s": 7589.858676055999,
+ "device": "TFRT_CPU_0",
+ "netket": "3.22.4",
+ "jax": "0.8.3",
+ "host": "vm",
+ "seed": 602,
+ "n_burn": 256,
+ "record": {
+  "energy_total": -52.52,
+  "sigma_total": null,
+  "energy_per_site": -0.5470833333333334,
+  "method": "DMRG",
+  "bound_type": "variational",
+  "reference": "McCulloch, Bishop & Gulacsi, Density matrix renormalization group algorithm and the two-dimensional t-J model, Philos. Mag. B 81, 1603 (2001), doi:10.1080/13642810110051782, arXiv:cond-mat/0103096"
+ },
+ "margin_per_site": 0.0003827160738122763,
+ "z_vs_record": 28.61709296588886,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "qmbl_record": {
+  "energy_per_site": -0.5484375,
+  "bound_type": "extrapolated",
+  "method": "DMRG"
+ },
+ "state_hash": "9e1dd5ba171278e2",
+ "stop": "budget",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 4.3343276000619185e-13,
+   "max_rel": 8.158476319282345e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.19745949364325e-13,
+   "max_rel": 6.104406978891094e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.7658874005905356e-13,
+   "max_rel": 7.128949484362402e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.9790441092408015e-13,
+   "max_rel": 7.684931727975596e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 3"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.3395908663015496e-13,
+   "max_rel": 6.404971991333554e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 4"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.776403250372996e-13,
+   "max_rel": 3.3843647271109267e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 5"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.836950034897532e-13,
+   "max_rel": 7.294310372417745e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 6"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 9.237599842283085e-14,
+   "max_rel": 1.7558446818161624e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 7"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.9895386941298166e-13,
+   "max_rel": 3.767712418525872e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 8"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.979054625302559e-13,
+   "max_rel": 7.562671963545837e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 9"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 4.05010352488397e-13,
+   "max_rel": 7.683147227720405e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 10"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.8474178851051184e-13,
+   "max_rel": 3.5247220686479585e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 11"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 4.1211541852283724e-13,
+   "max_rel": 7.81305747576149e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 12"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.6343123541455206e-13,
+   "max_rel": 3.0940277989912594e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 13"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.202693415999073e-13,
+   "max_rel": 4.177142009441097e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 14"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.7658863204098336e-13,
+   "max_rel": 7.027305605274334e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 15"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.694834384425193e-13,
+   "max_rel": 7.049397501445972e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 16"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.989550020193378e-13,
+   "max_rel": 3.7606868886607474e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 17"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.492166465481712e-13,
+   "max_rel": 2.833689153825278e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 18"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 4.26382431764029e-14,
+   "max_rel": 8.119235694494609e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 19"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.7658845921937063e-13,
+   "max_rel": 7.195118912064629e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 20"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.9184798323648609e-13,
+   "max_rel": 3.632306052538881e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 21"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 4.405365504852316e-13,
+   "max_rel": 8.503901516196198e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 22"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.0605928071183212e-13,
+   "max_rel": 3.8099667318407135e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 23"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.989540462960612e-13,
+   "max_rel": 3.7956873084464265e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 24"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.908009976966977e-13,
+   "max_rel": 7.428928779167865e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 25"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 8.527380711191763e-14,
+   "max_rel": 1.6212360987728943e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 26"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 4.0500984855558914e-13,
+   "max_rel": 7.722779104895103e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 27"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.907999050235344e-13,
+   "max_rel": 7.49969628355532e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 28"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.5632145852307096e-13,
+   "max_rel": 2.980469120871225e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 29"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.2027061175438178e-13,
+   "max_rel": 4.1693330469311675e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 30"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.4106390584060673e-13,
+   "max_rel": 6.4965692100642156e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 31"
+  }
+ ],
+ "repeat_check": {
+  "n": 1760,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one",
+ "variant": "second",
+ "budget_samples": 131072,
+ "sigma_target_per_site": null,
+ "qualified": true,
+ "__METRIC__": -0.5474660494071456,
+ "scorer": "qrec_verify.score v1.12",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "state_spec": "tj_mps.py:build_model",
+ "state_framework": "flax",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "jax.export (StableHLO), symbolic batch",
+  "variables_from": "the parameter file, read by the scorer"
+ }
+}
