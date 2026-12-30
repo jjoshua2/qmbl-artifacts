@@ -1,0 +1,39 @@
+{
+  "mode": "accelerated",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.5477071487296861,
+  "sigma_per_site": 8.108727102356184e-06,
+  "agreement_sigmas": 1.1840023065582546,
+  "warnings": [
+    [],
+    []
+  ],
+  "speedups": [
+    {
+      "energy_check": {
+        "used": true,
+        "rows_per_call": 64,
+        "stopped_growing": "too few rows for a larger batch"
+      }
+    },
+    {
+      "energy_check": {
+        "used": true,
+        "rows_per_call": 64,
+        "stopped_growing": "too few rows for a larger batch"
+      }
+    }
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ],
+  "evidence": "accelerated",
+  "accelerated_pair": true,
+  "verified": false,
+  "claim_ready": false
+}

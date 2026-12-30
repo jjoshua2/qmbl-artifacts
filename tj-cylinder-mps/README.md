@@ -1,7 +1,8 @@
 # t-J cylinder 6x16: a large spin-symmetric matrix product state, scored by sampling
 
 A state for the QMBL row `tJ/rectangular-6x16_96_PO_h8_J0.35` (6 sites around, 16 along, 8 holes, J = 0.35). It comes from
-spin-symmetric DMRG with 1,800 multiplets per bond, up to about 6,200 ordinary states. The verifier can contract a matrix
+spin-symmetric DMRG with 1,800 multiplets per bond, up to about 6,200 ordinary states. A larger state with 2,400 multiplets
+(about 8,300 ordinary states) followed, see [below](#a-larger-state-2400-multiplets). The verifier can contract a matrix
 product state exactly only up to about 720 multiplets on this lattice. So the state is a flax function that gives log psi,
 with a local-energy kernel, and the verifier samples it.
 
@@ -73,3 +74,24 @@ out or cut off.
 The 8 holes form two stripes across the cylinder, near columns 3 and 11, and DMRG moves them very slowly. One random start
 left nearly all of them in one half, 0.004 per site too high. `PIN=3:1,11:1` in `build/dmrg_tj.py` adds a potential in the first
 six sweeps that draws them to those columns.
+
+## A larger state, 2,400 multiplets
+
+The same code, continued from the 1,800 state with four more sweeps (`build/continue_dmrg.py`, log in `checks/dmrg_6x16_2400.log`).
+The parameter file `tj616_D2400.msgpack` (460 MB) is attached to the release `v2026.12-tj-cylinder-mps-2400`.
+
+| | Energy per site |
+|---|---:|
+| First sampler, seed 701 | -0.547716 ± 0.000011 |
+| Second sampler, seed 702 | -0.547697 ± 0.000012 |
+| **Both, inverse variance** | **-0.547707 ± 0.000008** |
+| The same state, contracted exactly with block2 (`checks/exact_6x16_2400.txt`) | -0.547702 |
+| DMRG's last sweep, before its final truncation | -0.547706 |
+
+- Both are our own accelerated runs, one with each sampler. QMBL has not measured the state. `checks/research-verifier` runs the
+  unchanged [research verifier](https://github.com/jjoshua2/verifier) 2.10.0 (248067cf) with the amplitudes and local energies of `checks/tj.cpp`,
+  compared with the flax state in every block. Every gate passes without a warning, and the runs differ by 1.2 combined errors.
+  They took 2.7 and 4.2 hours on 4 cores. All files are in `scores/2400/`.
+- `logpsi-check` passes on 48 configurations (largest difference 1.2e-12, `checks/logpsi_check_2400.txt`), and the local energies agree with the
+  verifier's operator to 2.1e-13 (`checks/test_6x16_2400.txt`).
+- On one core the flax version takes 115 ms per amplitude and 1.6 s per local energy. It has not been run on a GPU.

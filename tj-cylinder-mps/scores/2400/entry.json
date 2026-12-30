@@ -1,0 +1,86 @@
+{
+  "instance_id": "tJ/rectangular-6x16_96_PO_h8_J0.35",
+  "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+  "measurements": [
+    {
+      "seed": 701,
+      "energy_per_site": -0.5477164599878016,
+      "sigma_per_site": 1.1295904473488213e-05,
+      "status": "pass",
+      "qualified": true,
+      "n_samples": 131072,
+      "wall_s": 9773.207363749,
+      "state_hash": "fdd192b7a5d31010",
+      "variant": "first",
+      "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+    },
+    {
+      "seed": 702,
+      "energy_per_site": -0.5476972494840636,
+      "sigma_per_site": 1.1647101982969142e-05,
+      "status": "pass",
+      "qualified": true,
+      "n_samples": 131072,
+      "wall_s": 15129.95570717,
+      "state_hash": "fdd192b7a5d31010",
+      "variant": "second",
+      "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+    }
+  ],
+  "variants": [
+    "first",
+    "second"
+  ],
+  "second_sampler": true,
+  "evidence": "accelerated",
+  "research": {
+    "instance_sha256": "1d6f602ab29724a5a4571ed545bdf2bfe20a480fbe685ae362a5a4f3b1f4e155",
+    "verifier_sha256": "f2ff44ca36e099b01d52ff81a7d985ed9d8d8e7949388caf010b2186f954a86c",
+    "verifier_commit": "248067cfa4da20afa2d92c50c1670c1254aa2b9b",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "plain": false,
+    "framework": "flax",
+    "entry_point": "build_model",
+    "state_file_sha256": "ce5caeba770b5c5a0c317b31aca5447a570794002d0e8bbe1234bd2f0d6795be",
+    "checkpoint_sha256": "b8ac7de2df6584e8975db6e02e5f729f97c608a3c78dbf4465764e9a5b6475d8",
+    "kernel_sha256": "ce5caeba770b5c5a0c317b31aca5447a570794002d0e8bbe1234bd2f0d6795be",
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null,
+    "accelerated": {
+      "adapter": "4acd4118d54d807e80e773ea0c05db8b7118837a0c7df323f18cc191cbb40433",
+      "cpp": "ad1d2f2d8bdcfb43584e4403928d2c81e8270dda0877544a73359db0653b79b7",
+      "library": "118a0bb9fc56ed1a19957ec3e89ae13255f58407c712aebde9bca0f624fc4e3e",
+      "binding": "00e7966a3b54598c3f63bd4dfd490641a8ef1601b0ebdc32590f10c90b363f8e",
+      "state": "d8feefdbf21a90fcf19890d976614690febef949abe2e1f062d54313ee640bc0"
+    }
+  },
+  "problems": [],
+  "verified": false,
+  "claim_ready": false,
+  "new_record": true,
+  "unreliable_sigma_seeds": [],
+  "agreement_sigmas": 1.1840023065582546,
+  "energy_per_site": -0.5477071487296861,
+  "sigma_per_site": 8.108727102356184e-06,
+  "energy_total": -52.57988627804986,
+  "sigma_total": 0.0007784378018261936,
+  "target": {
+    "energy_per_site": -0.5470833333333334,
+    "sigma_per_site": null,
+    "method": "DMRG",
+    "reference": "McCulloch, Bishop & Gulacsi, Density matrix renormalization group algorithm and the two-dimensional t-J model, Philos. Mag. B 81, 1603 (2001), doi:10.1080/13642810110051782, arXiv:cond-mat/0103096"
+  },
+  "gap": -0.0011402566269965583,
+  "below_estimates": [],
+  "accelerated_pair": true
+}

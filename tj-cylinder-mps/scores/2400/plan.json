@@ -1,0 +1,60 @@
+{
+  "seeds": [
+    701,
+    702
+  ],
+  "instance_id": "tJ/rectangular-6x16_96_PO_h8_J0.35",
+  "inputs": [
+    "--state",
+    "tj_mps.py:build_model",
+    "--params",
+    "tj616_D2400.msgpack",
+    "--kernel",
+    "tj_mps.py:make_kernel"
+  ],
+  "provenance": {
+    "instance_sha256": "1d6f602ab29724a5a4571ed545bdf2bfe20a480fbe685ae362a5a4f3b1f4e155",
+    "verifier_sha256": "f2ff44ca36e099b01d52ff81a7d985ed9d8d8e7949388caf010b2186f954a86c",
+    "verifier_commit": "248067cfa4da20afa2d92c50c1670c1254aa2b9b",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "plain": false,
+    "framework": "flax",
+    "entry_point": "build_model",
+    "state_file_sha256": "ce5caeba770b5c5a0c317b31aca5447a570794002d0e8bbe1234bd2f0d6795be",
+    "checkpoint_sha256": "b8ac7de2df6584e8975db6e02e5f729f97c608a3c78dbf4465764e9a5b6475d8",
+    "kernel_sha256": "ce5caeba770b5c5a0c317b31aca5447a570794002d0e8bbe1234bd2f0d6795be",
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null,
+    "accelerated": {
+      "adapter": "4acd4118d54d807e80e773ea0c05db8b7118837a0c7df323f18cc191cbb40433",
+      "cpp": "ad1d2f2d8bdcfb43584e4403928d2c81e8270dda0877544a73359db0653b79b7",
+      "library": "118a0bb9fc56ed1a19957ec3e89ae13255f58407c712aebde9bca0f624fc4e3e",
+      "binding": "00e7966a3b54598c3f63bd4dfd490641a8ef1601b0ebdc32590f10c90b363f8e",
+      "state": "d8feefdbf21a90fcf19890d976614690febef949abe2e1f062d54313ee640bc0"
+    }
+  },
+  "instance_file": "data/tJ/rectangular-6x16_96_PO_h8_J0.35.json",
+  "reference_file": "cfg_2400.npz",
+  "reference_sha256": "987ad56e67358af412b025fe31e58993049f3d420175304f5b081c2c08c6e13b",
+  "mode": "research",
+  "max_hours": 12.0,
+  "continues": true,
+  "runtime": {
+    "machine": "x86_64",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "cores": 4,
+    "env": {
+      "OMP_NUM_THREADS": "4"
+    }
+  }
+}

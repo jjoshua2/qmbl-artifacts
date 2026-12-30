@@ -1,0 +1,104 @@
+start from the 1,800 state center 94 finished sweeps 0 open sweep None
+sweep 1 D=2400 environments 34s
+   94->89 E=-52.559498 34s
+   89->84 E=-52.559543 58s
+   84->79 E=-52.560086 145s
+   79->74 E=-52.561362 247s
+   74->69 E=-52.563477 328s
+   saved at center 69: 0s here, 2s project files
+   69->64 E=-52.565687 421s
+   64->59 E=-52.567154 513s
+   59->54 E=-52.568165 579s
+   54->49 E=-52.568607 630s
+   saved at center 49: 0s here, 2s project files
+   49->44 E=-52.568973 692s
+   44->39 E=-52.569498 756s
+   39->34 E=-52.570487 841s
+   34->29 E=-52.572196 946s
+   saved at center 29: 1s here, 25s project files
+   29->24 E=-52.574911 1063s
+   24->19 E=-52.576659 1145s
+   19->14 E=-52.577518 1215s
+   14->9 E=-52.577752 1273s
+   saved at center 9: 1s here, 26s project files
+   9->4 E=-52.577752 1316s
+   4->0 E=-52.577750 1316s
+   saved at center 0: 1s here, 27s project files
+tJ/rectangular-6x16_96_PO_h8_J0.35 1 2400 n E=-52.577752 E/N=-0.547684920 dw=4.32e-05 1316s
+sweep 2 D=2400 environments 67s
+   0->5 E=-52.577750 68s
+   5->10 E=-52.577769 92s
+   10->15 E=-52.577903 161s
+   15->20 E=-52.578111 249s
+   20->25 E=-52.578328 341s
+   saved at center 25: 1s here, 25s project files
+   25->30 E=-52.578383 456s
+   30->35 E=-52.578390 539s
+   35->40 E=-52.578343 606s
+   40->45 E=-52.578344 662s
+   45->50 E=-52.578397 712s
+   saved at center 50: 1s here, 26s project files
+   50->55 E=-52.578491 798s
+   55->60 E=-52.578770 875s
+   60->65 E=-52.579066 961s
+   65->70 E=-52.579255 1057s
+   saved at center 70: 1s here, 26s project files
+   70->75 E=-52.579238 1172s
+   75->80 E=-52.579212 1251s
+   80->85 E=-52.579143 1316s
+   85->90 E=-52.579068 1332s
+   90->94 E=-52.579064 1332s
+   saved at center 94: 1s here, 25s project files
+tJ/rectangular-6x16_96_PO_h8_J0.35 2 2400 n E=-52.579255 E/N=-0.547700571 dw=7.09e-05 1332s
+sweep 3 D=2400 environments 67s
+   94->89 E=-52.579064 68s
+   89->84 E=-52.579082 92s
+   84->79 E=-52.579194 176s
+   79->74 E=-52.579359 274s
+   74->69 E=-52.579504 377s
+   saved at center 69: 1s here, 25s project files
+   69->64 E=-52.579520 517s
+   64->59 E=-52.579444 618s
+   59->54 E=-52.579354 704s
+   saved at center 54: 1s here, 26s project files
+   54->49 E=-52.579317 801s
+   49->44 E=-52.579329 860s
+   44->39 E=-52.579386 934s
+   39->34 E=-52.579487 1030s
+   34->29 E=-52.579615 1142s
+   saved at center 29: 1s here, 26s project files
+   29->24 E=-52.579721 1298s
+   24->19 E=-52.579670 1424s
+   19->14 E=-52.579560 1530s
+   saved at center 14: 1s here, 26s project files
+   14->9 E=-52.579431 1630s
+   9->4 E=-52.579326 1644s
+   4->0 E=-52.579322 1644s
+   saved at center 0: 1s here, 27s project files
+tJ/rectangular-6x16_96_PO_h8_J0.35 3 2400   E=-52.579721 E/N=-0.547705432 dw=7.44e-05 1644s
+sweep 4 D=2400 environments 65s
+   0->5 E=-52.579322 65s
+   5->10 E=-52.579340 88s
+   10->15 E=-52.579456 166s
+   15->20 E=-52.579615 259s
+   20->25 E=-52.579739 363s
+   saved at center 25: 1s here, 27s project files
+   25->30 E=-52.579750 502s
+   30->35 E=-52.579654 598s
+   35->40 E=-52.579507 677s
+   40->45 E=-52.579434 736s
+   saved at center 45: 1s here, 25s project files
+   45->50 E=-52.579431 820s
+   50->55 E=-52.579489 890s
+   55->60 E=-52.579605 979s
+   60->65 E=-52.579730 1088s
+   saved at center 65: 1s here, 26s project files
+   65->70 E=-52.579818 1236s
+   70->75 E=-52.579754 1348s
+   75->80 E=-52.579629 1449s
+   saved at center 80: 1s here, 27s project files
+   80->85 E=-52.579496 1553s
+   85->90 E=-52.579395 1567s
+   90->94 E=-52.579391 1567s
+   saved at center 94: 1s here, 27s project files
+tJ/rectangular-6x16_96_PO_h8_J0.35 4 2400   E=-52.579818 E/N=-0.547706441 dw=7.56e-05 1567s
